@@ -1,0 +1,25 @@
+# Arquivos temporários de compilação LaTeX
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+
+# Arquivos temporários do Microsoft Word
+~$*.docx
+~$*.doc
+~WRL*.tmp
+
+# Sistema operacional
+Thumbs.db
+desktop.ini
+.DS_Store

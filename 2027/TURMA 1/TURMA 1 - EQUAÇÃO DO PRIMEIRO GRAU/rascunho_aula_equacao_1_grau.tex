@@ -1,0 +1,207 @@
+\documentclass[12pt,a4paper]{article}
+
+% Codificacao e idioma
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[portuguese]{babel}
+\usepackage{lmodern}
+
+% Matematica e layout
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{parskip}
+\usepackage[hidelinks]{hyperref}
+
+% Cores e ambientes simples para o rascunho
+\definecolor{azulTitulo}{RGB}{25,65,120}
+\definecolor{cinzaNota}{RGB}{90,95,105}
+
+\theoremstyle{definition}
+\newtheorem{definicao}{Definição}
+\newtheorem{exemplo}{Exemplo}
+
+\newenvironment{objetivos}{%
+  \par\medskip
+  \noindent\textbf{\color{azulTitulo}Objetivos da Aula}%
+  \begin{itemize}[leftmargin=1.5em, itemsep=2pt]
+}{%
+  \end{itemize}\medskip
+}
+
+\newenvironment{notaProf}{%
+  \par\smallskip
+  \noindent\textcolor{cinzaNota}{\textbf{[Nota de rascunho]} }\itshape\color{cinzaNota}%
+}{%
+  \par\smallskip
+}
+
+\title{\textbf{\color{azulTitulo}Rascunho de Aula: Equações do 1º Grau com uma Incógnita}}
+\author{Turma 1 -- Ano Letivo 2027}
+\date{Versão de Rascunho}
+
+\begin{document}
+
+\maketitle
+
+\begin{center}
+  \textbf{Tema:} Equações Polinomiais do 1º Grau \quad|\quad
+  \textbf{Duração prevista:} 1 a 2 aulas (50--100 min)
+\end{center}
+
+\begin{objetivos}
+  \item Compreender o conceito de equação e identificar incógnita, membros e coeficientes.
+  \item Reconhecer uma equação do 1º grau na forma geral $ax + b = 0$ ($a \neq 0$).
+  \item Aplicar os princípios de equivalência (aditivo e multiplicativo) para resolver equações do 1º grau.
+  \item Traduzir situações-problema do cotidiano para a linguagem algébrica e verificar a solução obtida.
+\end{objetivos}
+
+\section{Introdução e Motivação (10 min)}
+
+\begin{notaProf}
+  Iniciar com uma pergunta oral antes de apresentar a definição formal. Pode-se usar a analogia de uma balança de dois pratos em equilíbrio.
+\end{notaProf}
+
+Considere a seguinte situação:
+
+\begin{quote}
+  \textit{``Pensei em um número, multipliquei por $3$, somei $5$ ao resultado e obtive $20$. Em que número eu pensei?''}
+\end{quote}
+
+Se representarmos o número desconhecido pela letra $x$ (chamada de \textbf{incógnita}), podemos escrever a situação como uma igualdade matemática:
+\[
+  3x + 5 = 20
+\]
+Essa sentença matemática expressa uma igualdade que envolve pelo menos um valor desconhecido. É isso que chamamos de \textbf{equação}.
+
+\section{Definição e Elementos Principais (10 min)}
+
+\begin{definicao}
+  Uma \textbf{equação do 1º grau} com uma incógnita $x$ é toda equação que pode ser reduzida à forma geral:
+  \[
+    ax + b = 0, \quad \text{com } a, b \in \mathbb{R} \text{ e } a \neq 0.
+  \]
+\end{definicao}
+
+Em uma equação do tipo $3x + 5 = 20$, destacamos:
+\begin{itemize}[leftmargin=1.5em]
+  \item \textbf{Incógnita:} o valor desconhecido (neste caso, $x$).
+  \item \textbf{1º membro:} a expressão à esquerda do sinal de igual ($3x + 5$).
+  \item \textbf{2º membro:} a expressão à direita do sinal de igual ($20$).
+  \item \textbf{Raiz (ou solução) da equação:} o valor da incógnita que torna a igualdade verdadeira. Para $3x + 5 = 20$, a raiz é $x = 5$, pois $3(5) + 5 = 15 + 5 = 20$.
+  \item \textbf{Conjunto solução ($S$):} o conjunto formado pelas raízes da equação; aqui, $S = \{5\}$.
+\end{itemize}
+
+\section{Como Resolver: Princípios de Equivalência (15 min)}
+
+Resolver uma equação significa isolar a incógnita em um dos membros mantendo o equilíbrio da igualdade. Para isso, usamos dois princípios:
+
+\begin{enumerate}[leftmargin=1.5em]
+  \item \textbf{Princípio Aditivo:} Somar ou subtrair o mesmo número nos dois membros da equação não altera a igualdade.
+  \item \textbf{Princípio Multiplicativo:} Multiplicar ou dividir os dois membros da equação por um mesmo número diferente de zero não altera a igualdade.
+\end{enumerate}
+
+\begin{notaProf}
+  Mostrar primeiro realizando a operação nos dois lados (ex.: subtrair $5$ de ambos os membros) antes de introduzir o atalho prático de ``trocar de lado invertendo a operação''. Isso reduz erros de sinal.
+\end{notaProf}
+
+\subsection*{Roteiro prático de resolução}
+\begin{enumerate}[leftmargin=1.5em]
+  \item Eliminar parênteses (aplicando a propriedade distributiva) e denominadores, quando houver.
+  \item Agrupar os termos com incógnita em um membro e os termos numéricos no outro.
+  \item Reduzir os termos semelhantes até chegar à forma $ax = c$.
+  \item Dividir ambos os membros por $a$ para encontrar $x = \dfrac{c}{a}$.
+  \item Fazer a verificação (prova real), substituindo o valor encontrado na equação original.
+\end{enumerate}
+
+\section{Exemplos Resolvidos (15 min)}
+
+\begin{exemplo}[Equação direta]
+  Resolva $2x + 6 = 14$.
+  \begin{align*}
+    2x + 6 &= 14 \\
+    2x &= 14 - 6 \\
+    2x &= 8 \\
+    x &= \frac{8}{2} \\
+    x &= 4
+  \end{align*}
+  \textbf{Verificação:} $2(4) + 6 = 8 + 6 = 14$ (verdadeiro). Portanto, $S = \{4\}$.
+\end{exemplo}
+
+\begin{exemplo}[Incógnita nos dois membros]
+  Resolva $5x - 3 = 2x + 9$.
+  \begin{align*}
+    5x - 3 &= 2x + 9 \\
+    5x - 2x &= 9 + 3 \\
+    3x &= 12 \\
+    x &= \frac{12}{3} = 4
+  \end{align*}
+  Portanto, $S = \{4\}$.
+\end{exemplo}
+
+\begin{exemplo}[Uso de parênteses]
+  Resolva $3(x - 2) = x + 4$.
+  \begin{align*}
+    3x - 6 &= x + 4 \\
+    3x - x &= 4 + 6 \\
+    2x &= 10 \\
+    x &= 5
+  \end{align*}
+  Portanto, $S = \{5\}$.
+\end{exemplo}
+
+\begin{exemplo}[Equação com fração]
+  Resolva $\dfrac{x}{2} + 3 = 7$.
+  \begin{align*}
+    \frac{x}{2} &= 7 - 3 \\
+    \frac{x}{2} &= 4 \\
+    x &= 4 \cdot 2 \\
+    x &= 8
+  \end{align*}
+  Portanto, $S = \{8\}$.
+\end{exemplo}
+
+\section{Exercícios Propostos}
+
+\begin{notaProf}
+  Selecionar 3 ou 4 itens para resolução em sala e deixar os demais como tarefa de casa.
+\end{notaProf}
+
+\subsection*{Parte A -- Resolva as equações em $\mathbb{R}$}
+\begin{enumerate}[label=\alph*), leftmargin=1.8em]
+  \item $x + 9 = 15$
+  \item $4x - 7 = 13$
+  \item $6x + 2 = 4x + 10$
+  \item $2(x + 3) = 18$
+  \item $5(x - 1) - 2x = 13$
+  \item $\dfrac{x}{3} - 4 = 2$
+\end{enumerate}
+
+\subsection*{Parte B -- Problemas contextualizados}
+\begin{enumerate}[leftmargin=1.8em]
+  \item O dobro de um número somado com $7$ é igual a $25$. Qual é esse número?
+  \item Um motorista de aplicativo cobra uma taxa fixa de R\$\,5{,}00 mais R\$\,2{,}50 por quilômetro rodado. Se uma corrida custou R\$\,25{,}00, quantos quilômetros foram percorridos?
+  \item A soma das idades de Ana e Bruno é $34$ anos. Sabendo que Bruno é $6$ anos mais velho que Ana, qual é a idade de cada um?
+\end{enumerate}
+
+\section*{Gabarito (Uso do Professor)}
+
+\textbf{Parte A:}
+\begin{enumerate}[label=\alph*), leftmargin=1.8em]
+  \item $S = \{6\}$
+  \item $S = \{5\}$
+  \item $S = \{4\}$
+  \item $S = \{6\}$
+  \item $S = \{6\}$
+  \item $S = \{18\}$
+\end{enumerate}
+
+\textbf{Parte B:}
+\begin{enumerate}[leftmargin=1.8em]
+  \item $2x + 7 = 25 \implies x = 9$. O número é $9$.
+  \item $5 + 2{,}5x = 25 \implies x = 8$. Foram percorridos $8\text{ km}$.
+  \item $x + (x + 6) = 34 \implies 2x = 28 \implies x = 14$. Ana tem $14$ anos e Bruno tem $20$ anos.
+\end{enumerate}
+
+\end{document}
